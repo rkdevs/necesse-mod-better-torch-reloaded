@@ -17,7 +17,7 @@ Here's the current textures and how to submit a new one:
 **Better Torch Reloaded** is a Necesse mod that adds a stronger, configurable wooden torch. It extends the vanilla torch and gives it a light level twice the vanilla default.
 
 - **Current version:** `1.2.2`
-- **Target Necesse game version:** `1.3.3`
+- **Target Necesse game version:** `1.4.0`
 - **Author:** Rkdevs
 
 The mod is available on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3311404008).
